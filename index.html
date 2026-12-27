@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator | Milestone 5</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="calculator">
+    <p class="eyebrow">MILESTONE 5</p>
+    <h1>Simple Calculator</h1>
+    <p class="subtitle">Choose two numbers and an operation.</p>
+
+    <div class="fields">
+      <label for="first-number">First number
+        <input id="first-number" type="number" step="any" placeholder="e.g. 12">
+      </label>
+      <label for="second-number">Second number
+        <input id="second-number" type="number" step="any" placeholder="e.g. 5">
+      </label>
+    </div>
+
+    <div class="operations" aria-label="Calculator operations">
+      <button type="button" data-operation="add">Add <span>+</span></button>
+      <button type="button" data-operation="subtract">Subtract <span>−</span></button>
+      <button type="button" data-operation="multiply">Multiply <span>×</span></button>
+      <button type="button" data-operation="divide">Divide <span>÷</span></button>
+    </div>
+
+    <section class="result-box" aria-live="polite">
+      <p class="result-label">RESULT</p>
+      <p id="result">Your answer will appear here</p>
+    </section>
+    <button id="clear-button" class="clear-button" type="button">Clear inputs</button>
+    <p class="footnote">Supports whole numbers and decimals.</p>
+  </main>
+</body>
+</html>
